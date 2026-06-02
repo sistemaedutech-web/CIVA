@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-display: "Cinzel", serif;
+  --font-serif: "Cinzel", serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-brand-red: #C52C24; /* Rich Vintage Terracotta Red */
+  --color-brand-red-light: #E04D45; 
+  --color-brand-gold: #D4AF37; /* Brass Gold Vintage Premium */
+  --color-brand-gold-dark: #A27D11;
+  
+  --color-carbon-black: #112216; /* Sophisticated British Racing Green (no black!) */
+  --color-carbon-dark: #193121;  /* Lighter dark spruce green card background */
+  --color-carbon-gray: #2B4E38;  /* Gold/sage tinged line divider */
+  --color-carbon-light: #9CBAA7; /* Elegant vintage sage-silver typewriter gray */
+  --color-ice-white: #FAF6EE;    /* Warm ivory/cream letterpress text */
+  --color-gold-glow: rgba(212, 175, 55, 0.15);
+  --color-red-glow: rgba(197, 44, 36, 0.2);
+
+  --color-black: #112216; /* Overwriting black to make sure NO hardcoded black exists */
+}
+
+/* Custom Base Styles */
+html, body {
+  background-color: var(--color-carbon-black);
+  color: var(--color-ice-white);
+  font-family: var(--font-sans);
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+/* Elegant Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-carbon-black);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-carbon-gray);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-gold);
+}
+
+/* Selection color */
+::selection {
+  background-color: var(--color-brand-gold);
+  color: #112216;
+}
+
+/* CSS Grid Masonry custom support */
+.masonry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  grid-gap: 1.5rem;
+}
+
+/* Lightbox Animation Smoothness */
+.lightbox-overlay {
+  backdrop-filter: blur(12px);
+}

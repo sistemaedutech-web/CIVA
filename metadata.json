@@ -1,0 +1,6 @@
+{
+  "name": "CIVA - Clube de Veículos Antigos",
+  "description": "Website oficial e painel administrativo do Clube Imperatrizense de Veículos Antigos (CIVA). Tradição, elegância e nostalgia automobilística.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
